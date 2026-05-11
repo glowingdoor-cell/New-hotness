@@ -1,0 +1,2 @@
+# New-hotness
+Passive income
